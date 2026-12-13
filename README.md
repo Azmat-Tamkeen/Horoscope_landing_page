@@ -122,4 +122,3 @@ The project is deployed on **Render** as a Static Site.
 \<p align="center">
 &#x20; If you like this project, consider giving the repository a ⭐!
 \</p>
-
