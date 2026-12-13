@@ -107,7 +107,6 @@ The project is deployed using **Render** as a Static Site.
 
 ## 🎯 Learning Outcomes
 
-- Hands-on experience with React and TypeScript.
 - Understanding component-based frontend development.
 - Building responsive user interfaces.
 - Working with Git and GitHub.
